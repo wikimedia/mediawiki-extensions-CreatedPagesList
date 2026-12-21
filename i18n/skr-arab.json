@@ -1,9 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"createdpageslist": "بݨے صفحیاں دی لسٹ",
+	"createdpageslist-desc": "[[Special:CreatedPagesList]] صفحہ رلیندی ہے، جیڑھا چُݨے مصنف دے بݨائے سارے مضمون لسٹ کریندے",
+	"createdpageslist-notfound": "ورتن آلا کائنی لبھیا۔",
 	"createdpageslist-username": "ورتݨ آلا",
-	"createdpageslist-submit": "لبھو"
+	"createdpageslist-submit": "لبھو",
+	"createdpageslist-summary": "ایہ خاص صفحہ مخصوص ورتن آلے دے بݨائے سارے مضمون (یعنی مواد ناں تھاں وچ صفحے) لسٹ کریندے۔"
 }
